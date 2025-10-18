@@ -12,12 +12,15 @@
 
 # Кулер [be quiet! Pure Rock 3 Black](https://hard.rozetka.com.ua/ua/be-quiet-bk039/p490336359/?utm_source=chatgpt.com) ~ 1600 грн
 
-# Клавіатура [A4Tech FX60 USB Grey White backlit](https://hard.rozetka.com.ua/ua/a4tech-fx60-usb-grey-white-backlit/p361658529/) ~ 1300 грн
 
-# Миша [A4Tech Fstyler FM12S Black](https://hard.rozetka.com.ua/ua/439328186/p439328186/) ~ 300 грн
+Всього (дуже грубо): 25 000 грн
+
+---
 
 # Монітор [27" Samsung Essential S3 (LS27D366GAIXCI)](https://hard.rozetka.com.ua/ua/samsung-ls27d366gaixci/p460732674/) ~ 5000 грн
 
----
+# Клавіатура [A4Tech FX60 USB Grey White backlit](https://hard.rozetka.com.ua/ua/a4tech-fx60-usb-grey-white-backlit/p361658529/) ~ 1300 грн
+
+# Миша [A4Tech Fstyler FM12S Black](https://hard.rozetka.com.ua/ua/439328186/p439328186/) ~ 300 грн
 
 Всього (дуже грубо): 32 000 грн
